@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "generate": "tsx scripts/generate-learn-registry.ts && tsx scripts/generate-registry-data.ts && tsx scripts/generate-blog-registry.ts && tsx scripts/generate-ui-mirror.ts && tsx scripts/generate-stats.ts && tsx scripts/generate-sitemap.ts",
+    "generate": "tsx scripts/generate-learn-registry.ts && tsx scripts/generate-registry-data.ts && tsx scripts/generate-ui-mirror.ts && tsx scripts/generate-stats.ts && tsx scripts/generate-sitemap.ts",
     "predev": "npm run generate",
     "dev": "vite dev",
     "prebuild": "npm run generate",
@@ -11,24 +11,24 @@
     "start": "node .output/server/index.mjs",
     "lint": "eslint src/",
     "format:check": "prettier --check src/",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/unit/*.test.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
     "@fontsource-variable/geist": "^5.2.9",
-    "@gsap/react": "^2.1.2",
     "@tailwindcss/vite": "^4.3.0",
     "@tanstack/react-query": "^5.100.14",
-    "@tanstack/react-router": "^1.170.11",
-    "@tanstack/react-start": "^1.168.20",
+    "@tanstack/react-router": "^1.170.42",
+    "@tanstack/react-start": "~1.168.61",
+    "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.0.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "fuse.js": "^7.5.0",
     "geist": "^1.7.0",
-    "gsap": "^3.15.0",
     "lucide-react": "^1.7.0",
-    "nitro": "^3.0.260311-beta",
+    "nitro": "^3.0.260429-beta",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "react-markdown": "^10.1.0",
@@ -42,7 +42,8 @@
   },
   "overrides": {
     "h3": "2.0.1-rc.20",
-    "h3-v2": "npm:h3@2.0.1-rc.20"
+    "h3-v2": "npm:h3@2.0.1-rc.20",
+    "minimatch": "^11.0.4"
   },
   "devDependencies": {
     "@playwright/test": "^1.60.0",
@@ -54,6 +55,6 @@
     "prettier": "^3.8.3",
     "tsx": "^4.22.4",
     "typescript": "^5.8.3",
-    "vite": "^7.3.2"
+    "vite": "^7.3.7"
   }
 }
