@@ -17,6 +17,11 @@ updates:
           - "react-dom"
           - "@types/react"
           - "@types/react-dom"
+      # TypeScript 7 runs side by side with TypeScript 6 (see CONTRIBUTING.md), so both aliases move together.
+      typescript:
+        patterns:
+          - "typescript"
+          - "@typescript/native"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:

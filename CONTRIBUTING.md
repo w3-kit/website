@@ -35,7 +35,7 @@ This is a TanStack Start application using Feature-Sliced Design (FSD).
 ```bash
 git clone https://github.com/YOUR_USERNAME/website.git
 cd website
-npm install --legacy-peer-deps
+npm install
 npm run dev
 ```
 
@@ -44,6 +44,10 @@ npm run dev
 ```bash
 npm run build && npm run typecheck && npm run lint && npm run format:check
 ```
+
+### TypeScript 7 and TypeScript 6
+
+`npm run typecheck` uses TypeScript 7 (`@typescript/native`). typescript-eslint does not support TypeScript 7 yet, so the `typescript` package is aliased to `@typescript/typescript6` for ESLint and editors. `tsconfig.json` sets `strict: true`, so both versions check the same rules. When typescript-eslint supports TypeScript 7, replace both entries with a single `"typescript": "^7"`.
 
 ## What to contribute
 
