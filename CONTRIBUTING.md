@@ -6,7 +6,7 @@ Thanks for your interest in contributing to the w3-kit website!
 
 1. Fork the repo
 2. Create a branch (`git checkout -b my-change`)
-3. Install dependencies with Node 24 or later (npm 11): `npm install`
+3. Install dependencies with Node 24 (npm 11): `npm install`
 4. Start dev server: `npm run dev`
 5. Make your changes
 6. Commit and push
