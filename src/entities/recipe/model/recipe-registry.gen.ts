@@ -49,9 +49,15 @@ import mintNftMeta from "@learn/recipes/mint-nft/meta.json";
 import mintNftEvm from "@learn/recipes/mint-nft/evm.tsx?raw";
 import mintNftSolana from "@learn/recipes/mint-nft/solana.tsx?raw";
 import mintNftLearn from "@learn/recipes/mint-nft/mint-nft.learn.md?raw";
+import multiChainConfigMeta from "@learn/recipes/multi-chain-config/meta.json";
+import multiChainConfigEvm from "@learn/recipes/multi-chain-config/evm.tsx?raw";
+import multiChainConfigLearn from "@learn/recipes/multi-chain-config/multi-chain-config.learn.md?raw";
 import onchainSvgNftMeta from "@learn/recipes/onchain-svg-nft/meta.json";
 import onchainSvgNftEvm from "@learn/recipes/onchain-svg-nft/evm.tsx?raw";
 import onchainSvgNftLearn from "@learn/recipes/onchain-svg-nft/onchain-svg-nft.learn.md?raw";
+import pinIpfsMeta from "@learn/recipes/pin-ipfs/meta.json";
+import pinIpfsEvm from "@learn/recipes/pin-ipfs/evm.tsx?raw";
+import pinIpfsLearn from "@learn/recipes/pin-ipfs/pin-ipfs.learn.md?raw";
 import provideLiquidityMeta from "@learn/recipes/provide-liquidity/meta.json";
 import provideLiquidityEvm from "@learn/recipes/provide-liquidity/evm.tsx?raw";
 import provideLiquiditySolana from "@learn/recipes/provide-liquidity/solana.tsx?raw";
@@ -76,6 +82,9 @@ import switchNetworkMeta from "@learn/recipes/switch-network/meta.json";
 import switchNetworkEvm from "@learn/recipes/switch-network/evm.tsx?raw";
 import switchNetworkSolana from "@learn/recipes/switch-network/solana.tsx?raw";
 import switchNetworkLearn from "@learn/recipes/switch-network/switch-network.learn.md?raw";
+import tokenVestingMeta from "@learn/recipes/token-vesting/meta.json";
+import tokenVestingSolana from "@learn/recipes/token-vesting/solana.tsx?raw";
+import tokenVestingLearn from "@learn/recipes/token-vesting/token-vesting.learn.md?raw";
 import transferTokensMeta from "@learn/recipes/transfer-tokens/meta.json";
 import transferTokensEvm from "@learn/recipes/transfer-tokens/evm.tsx?raw";
 import transferTokensSolana from "@learn/recipes/transfer-tokens/solana.tsx?raw";
@@ -84,6 +93,9 @@ import watchTransfersMeta from "@learn/recipes/watch-transfers/meta.json";
 import watchTransfersEvm from "@learn/recipes/watch-transfers/evm.tsx?raw";
 import watchTransfersSolana from "@learn/recipes/watch-transfers/solana.tsx?raw";
 import watchTransfersLearn from "@learn/recipes/watch-transfers/watch-transfers.learn.md?raw";
+import wrapEthMeta from "@learn/recipes/wrap-eth/meta.json";
+import wrapEthEvm from "@learn/recipes/wrap-eth/evm.tsx?raw";
+import wrapEthLearn from "@learn/recipes/wrap-eth/wrap-eth.learn.md?raw";
 
 export const recipeRegistry: RecipeMeta[] = [
   {
@@ -231,6 +243,18 @@ export const recipeRegistry: RecipeMeta[] = [
     author: mintNftMeta.author ?? "",
   },
   {
+    id: multiChainConfigMeta.name,
+    name: multiChainConfigMeta.name,
+    description: multiChainConfigMeta.description,
+    slug: multiChainConfigMeta.name,
+    chains: multiChainConfigMeta.chains,
+    dependencies: multiChainConfigMeta.dependencies,
+    evmCode: multiChainConfigEvm,
+    solanaCode: "",
+    learnContent: multiChainConfigLearn,
+    author: multiChainConfigMeta.author ?? "",
+  },
+  {
     id: onchainSvgNftMeta.name,
     name: onchainSvgNftMeta.name,
     description: onchainSvgNftMeta.description,
@@ -241,6 +265,18 @@ export const recipeRegistry: RecipeMeta[] = [
     solanaCode: "",
     learnContent: onchainSvgNftLearn,
     author: onchainSvgNftMeta.author ?? "",
+  },
+  {
+    id: pinIpfsMeta.name,
+    name: pinIpfsMeta.name,
+    description: pinIpfsMeta.description,
+    slug: pinIpfsMeta.name,
+    chains: pinIpfsMeta.chains,
+    dependencies: pinIpfsMeta.dependencies,
+    evmCode: pinIpfsEvm,
+    solanaCode: "",
+    learnContent: pinIpfsLearn,
+    author: pinIpfsMeta.author ?? "",
   },
   {
     id: provideLiquidityMeta.name,
@@ -315,6 +351,18 @@ export const recipeRegistry: RecipeMeta[] = [
     author: switchNetworkMeta.author ?? "",
   },
   {
+    id: tokenVestingMeta.name,
+    name: tokenVestingMeta.name,
+    description: tokenVestingMeta.description,
+    slug: tokenVestingMeta.name,
+    chains: tokenVestingMeta.chains,
+    dependencies: tokenVestingMeta.dependencies,
+    evmCode: "",
+    solanaCode: tokenVestingSolana,
+    learnContent: tokenVestingLearn,
+    author: tokenVestingMeta.author ?? "",
+  },
+  {
     id: transferTokensMeta.name,
     name: transferTokensMeta.name,
     description: transferTokensMeta.description,
@@ -337,5 +385,17 @@ export const recipeRegistry: RecipeMeta[] = [
     solanaCode: watchTransfersSolana,
     learnContent: watchTransfersLearn,
     author: watchTransfersMeta.author ?? "",
+  },
+  {
+    id: wrapEthMeta.name,
+    name: wrapEthMeta.name,
+    description: wrapEthMeta.description,
+    slug: wrapEthMeta.name,
+    chains: wrapEthMeta.chains,
+    dependencies: wrapEthMeta.dependencies,
+    evmCode: wrapEthEvm,
+    solanaCode: "",
+    learnContent: wrapEthLearn,
+    author: wrapEthMeta.author ?? "",
   },
 ];
